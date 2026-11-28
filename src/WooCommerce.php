@@ -3,9 +3,9 @@
  * CookiePilot WooCommerce Integration Helper
  *
  * Pure detection helpers — no hooks of its own. Two consumers:
- *   1. CookiePilot_Frontend, to tag the CMP bundle with the current store
+ *   1. Frontend, to tag the CMP bundle with the current store
  *      page type (data-page-type) so load order can be reasoned about.
- *   2. CookiePilot_Admin, to surface a WooCommerce panel + pre-consent
+ *   2. Admin, to surface a WooCommerce panel + pre-consent
  *      tracker checklist in the React admin app.
  *
  * Everything is guarded with class_exists()/function_exists() so the plugin
@@ -14,11 +14,9 @@
  * @package CookiePilot
  */
 
-if (!defined('ABSPATH')) {
-    exit;
-}
+namespace CookiePilot\WordPress;
 
-class CookiePilot_WooCommerce {
+class WooCommerce {
     /**
      * Is WooCommerce active on this site?
      *
@@ -104,12 +102,12 @@ class CookiePilot_WooCommerce {
             [
                 'id' => 'pixelyoursite',
                 'name' => 'PixelYourSite (Meta / Google Ads / GA4)',
-                // CookiePilot_PixelYourSite passes the visitor's consent to PYS
+                // PixelYourSite passes the visitor's consent to PYS
                 // (pixels, its cookies, Conversions API). Autoblocking alone
                 // cannot stop PYS's server-side events.
-                'handlesConsent' => CookiePilot_PixelYourSite::is_enabled(),
-                'integrated' => CookiePilot_PixelYourSite::is_enabled(),
-                'check' => ['CookiePilot_PixelYourSite', 'is_pys_active'],
+                'handlesConsent' => PixelYourSite::is_enabled(),
+                'integrated' => PixelYourSite::is_enabled(),
+                'check' => [PixelYourSite::class, 'is_pys_active'],
             ],
             [
                 'id' => 'gtm4wp',

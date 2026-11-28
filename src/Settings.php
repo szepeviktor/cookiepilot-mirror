@@ -5,11 +5,9 @@
  * @package CookiePilot
  */
 
-if (!defined('ABSPATH')) {
-    exit;
-}
+namespace CookiePilot\WordPress;
 
-class CookiePilot_Settings {
+class Settings {
     const OPTION_PREFIX = 'cookiepilot_';
 
     /**

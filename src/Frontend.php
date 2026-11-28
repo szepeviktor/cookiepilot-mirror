@@ -5,11 +5,9 @@
  * @package CookiePilot
  */
 
-if (!defined('ABSPATH')) {
-    exit;
-}
+namespace CookiePilot\WordPress;
 
-class CookiePilot_Frontend {
+class Frontend {
     /**
      * Script handle for the CMP bundle.
      */
@@ -51,8 +49,8 @@ class CookiePilot_Frontend {
             return $urls;
         }
 
-        $urls[] = ['href' => COOKIEPILOT_CDN_URL];
-        $urls[] = ['href' => COOKIEPILOT_API_URL, 'crossorigin' => 'anonymous'];
+        $urls[] = ['href' => Config::get('cdnUrl')];
+        $urls[] = ['href' => Config::get('apiUrl'), 'crossorigin' => 'anonymous'];
 
         return $urls;
     }
@@ -99,7 +97,7 @@ class CookiePilot_Frontend {
             return false;
         }
 
-        $should = !empty(CookiePilot_Settings::get('api_key'));
+        $should = !empty(Settings::get('api_key'));
 
         /**
          * Filter whether the CookiePilot consent scripts load on this request.
@@ -110,7 +108,7 @@ class CookiePilot_Frontend {
         return (bool) apply_filters(
             'cookiepilot_should_inject',
             $should,
-            CookiePilot_WooCommerce::current_context()
+            WooCommerce::current_context()
         );
     }
 
@@ -161,7 +159,7 @@ class CookiePilot_Frontend {
         // under the old one. Loaded in <head>.
         wp_enqueue_script(
             self::CMP_HANDLE,
-            COOKIEPILOT_CDN_URL . '/cookiepilot.js',
+            Config::get('cdnUrl') . '/cookiepilot.js',
             [],
             '2',
             false
@@ -182,7 +180,7 @@ class CookiePilot_Frontend {
             return $tag;
         }
 
-        $api_key = CookiePilot_Settings::get('api_key');
+        $api_key = Settings::get('api_key');
         if (empty($api_key)) {
             return $tag;
         }
@@ -198,7 +196,7 @@ class CookiePilot_Frontend {
         // before any tag, so consent defaults are correct on checkout/cart; this
         // attribute simply lets the widget (and debugging) reason about store
         // context without changing the always-on load order.
-        $page_type = CookiePilot_WooCommerce::current_context();
+        $page_type = WooCommerce::current_context();
         if ($page_type) {
             $attributes .= sprintf(' data-page-type="%s"', esc_attr($page_type));
         }
