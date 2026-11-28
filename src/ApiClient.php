@@ -5,15 +5,15 @@
  * @package CookiePilot
  */
 
-if (!defined('ABSPATH')) {
-    exit;
-}
+namespace CookiePilot\WordPress;
 
-class CookiePilot_API_Client {
+use WP_Error;
+
+class ApiClient {
     private $api_url;
 
     public function __construct() {
-        $this->api_url = COOKIEPILOT_API_URL;
+        $this->api_url = Config::get('apiUrl');
     }
 
     /**
@@ -34,14 +34,14 @@ class CookiePilot_API_Client {
 
         if ($auth) {
             // Check if we're in agency mode - use API key
-            if (CookiePilot_Settings::is_agency_mode()) {
-                $api_key = CookiePilot_Settings::get('api_key');
+            if (Settings::is_agency_mode()) {
+                $api_key = Settings::get('api_key');
                 if ($api_key) {
                     $headers['X-Api-Key'] = $api_key;
                 }
             } else {
                 // Normal mode - use access token
-                $token = CookiePilot_Settings::get('access_token');
+                $token = Settings::get('access_token');
                 if ($token) {
                     $headers['Authorization'] = 'Bearer ' . $token;
                 }
@@ -69,11 +69,11 @@ class CookiePilot_API_Client {
         $decoded = json_decode($body, true);
 
         // Handle 401 - try to refresh token (only in normal mode, not agency mode)
-        if ($status_code === 401 && $auth && !CookiePilot_Settings::is_agency_mode()) {
+        if ($status_code === 401 && $auth && !Settings::is_agency_mode()) {
             $refresh_result = $this->refresh_token();
             if (!is_wp_error($refresh_result)) {
                 // Retry original request with new token
-                $headers['Authorization'] = 'Bearer ' . CookiePilot_Settings::get('access_token');
+                $headers['Authorization'] = 'Bearer ' . Settings::get('access_token');
                 $args['headers'] = $headers;
                 $response = wp_remote_request($url, $args);
 
@@ -114,7 +114,7 @@ class CookiePilot_API_Client {
             'organizationName' => $organization_name,
             'acceptTerms' => true,
             // Sign-up source, in the API's attribution shape; same values as
-            // cookiepilot_tracked_url(). Names the plugin only, never the site.
+            // Plugin::trackedUrl(). Names the plugin only, never the site.
             'attribution' => [
                 'utmSource' => 'wordpress-plugin',
                 'utmMedium' => 'plugin',
@@ -179,7 +179,7 @@ class CookiePilot_API_Client {
      * @return array|WP_Error
      */
     public function refresh_token() {
-        $refresh_token = CookiePilot_Settings::get('refresh_token');
+        $refresh_token = Settings::get('refresh_token');
         if (empty($refresh_token)) {
             return new WP_Error('no_refresh_token', 'No refresh token available');
         }
@@ -189,8 +189,8 @@ class CookiePilot_API_Client {
         ]);
 
         if (!is_wp_error($result) && isset($result['data'])) {
-            CookiePilot_Settings::set('access_token', $result['data']['accessToken']);
-            CookiePilot_Settings::set('refresh_token', $result['data']['refreshToken']);
+            Settings::set('access_token', $result['data']['accessToken']);
+            Settings::set('refresh_token', $result['data']['refreshToken']);
         }
 
         return $result;
@@ -234,7 +234,7 @@ class CookiePilot_API_Client {
      */
     public function get_domain($domain_id) {
         // In agency mode, use the API key endpoint
-        if (CookiePilot_Settings::is_agency_mode()) {
+        if (Settings::is_agency_mode()) {
             return $this->request('GET', '/api/wp/agency/domain', [], true);
         }
         return $this->request('GET', '/api/wp/domains/' . $domain_id, [], true);
@@ -249,7 +249,7 @@ class CookiePilot_API_Client {
      */
     public function update_config($domain_id, $config) {
         // In agency mode, use the API key endpoint
-        if (CookiePilot_Settings::is_agency_mode()) {
+        if (Settings::is_agency_mode()) {
             return $this->request('PUT', '/api/wp/agency/domain/config', $config, true);
         }
         return $this->request('PUT', '/api/wp/domains/' . $domain_id . '/config', $config, true);

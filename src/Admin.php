@@ -5,15 +5,16 @@
  * @package CookiePilot
  */
 
-if (!defined('ABSPATH')) {
-    exit;
-}
+namespace CookiePilot\WordPress;
 
-class CookiePilot_Admin {
+use WP_Error;
+use WP_REST_Request;
+
+class Admin {
     private $api_client;
 
     public function __construct() {
-        $this->api_client = new CookiePilot_API_Client();
+        $this->api_client = new ApiClient();
     }
 
     /**
@@ -61,18 +62,18 @@ class CookiePilot_Admin {
         // Admin styles
         wp_enqueue_style(
             'cookiepilot-admin',
-            COOKIEPILOT_PLUGIN_URL . 'admin/css/admin.css',
+            plugin_dir_url(Config::get('filePath')) . 'admin/css/admin.css',
             [],
-            COOKIEPILOT_VERSION
+            Config::get('version')
         );
 
         // React admin app. Depends on wp-i18n so the bundle can call
         // wp.i18n.__() for its (English source) UI strings.
         wp_enqueue_script(
             'cookiepilot-admin',
-            COOKIEPILOT_PLUGIN_URL . 'admin/js/admin.js',
+            plugin_dir_url(Config::get('filePath')) . 'admin/js/admin.js',
             ['wp-element', 'wp-i18n'],
-            COOKIEPILOT_VERSION,
+            Config::get('version'),
             true
         );
 
@@ -82,35 +83,35 @@ class CookiePilot_Admin {
         wp_set_script_translations(
             'cookiepilot-admin',
             'cookiepilot',
-            COOKIEPILOT_PLUGIN_DIR . 'languages'
+            dirname(Config::get('filePath')) . '/languages'
         );
 
         // Pass data to JavaScript (for React app)
-        $api_key = CookiePilot_Settings::get('api_key') ?: '';
+        $api_key = Settings::get('api_key') ?: '';
         wp_localize_script('cookiepilot-admin', 'cookiepilotAdmin', [
-            'apiUrl' => COOKIEPILOT_API_URL,
-            'cdnUrl' => COOKIEPILOT_CDN_URL,
-            'panelUrl' => COOKIEPILOT_PANEL_URL,
+            'apiUrl' => Config::get('apiUrl'),
+            'cdnUrl' => Config::get('cdnUrl'),
+            'panelUrl' => Config::get('panelUrl'),
             'restUrl' => rest_url('cookiepilot/v1'),
             'nonce' => wp_create_nonce('wp_rest'),
-            'pluginUrl' => COOKIEPILOT_PLUGIN_URL,
+            'pluginUrl' => plugin_dir_url(Config::get('filePath')),
             'siteUrl' => home_url(),
-            'siteHostname' => CookiePilot_Settings::get_site_hostname(),
+            'siteHostname' => Settings::get_site_hostname(),
             'adminUrl' => admin_url('admin.php?page=cookiepilot'),
             // Agency mode info
-            'isAgencyMode' => CookiePilot_Settings::is_agency_mode(),
-            'hasDomain' => CookiePilot_Settings::has_domain(),
-            'domainId' => CookiePilot_Settings::get('domain_id'),
+            'isAgencyMode' => Settings::is_agency_mode(),
+            'hasDomain' => Settings::has_domain(),
+            'domainId' => Settings::get('domain_id'),
             'apiKeyPrefix' => substr($api_key, 0, 12) . '...',
-            'organizationName' => CookiePilot_Settings::get('organization_name'),
-            'pendingVerificationEmail' => CookiePilot_Settings::get('pending_verification_email'),
+            'organizationName' => Settings::get('organization_name'),
+            'pendingVerificationEmail' => Settings::get('pending_verification_email'),
             // Integration diagnostics (consumed by the connection-status card).
             'hasApiKey' => !empty($api_key),
             // The front-end scripts inject on every non-admin request whenever an
-            // API key is configured (see CookiePilot_Frontend::should_inject()).
+            // API key is configured (see Frontend::should_inject()).
             'frontendActive' => !empty($api_key),
             // WooCommerce context for the store integration panel.
-            'woocommerce' => CookiePilot_WooCommerce::summary_for_api(),
+            'woocommerce' => WooCommerce::summary_for_api(),
         ]);
     }
 
@@ -118,8 +119,8 @@ class CookiePilot_Admin {
      * Render admin page
      */
     public function render_admin_page() {
-        $panel_url = cookiepilot_tracked_url(COOKIEPILOT_PANEL_URL, 'admin-fallback');
-        $support_url = cookiepilot_tracked_url('https://cookiepilot.io/en/contact', 'admin-fallback');
+        $panel_url = Plugin::trackedUrl(Config::get('panelUrl'), 'admin-fallback');
+        $support_url = Plugin::trackedUrl('https://cookiepilot.io/en/contact', 'admin-fallback');
         // Loading + fallback live inside the root; React replaces them on mount.
         // If the bundle fails to load/parse, the fallback stays visible instead of
         // a blank page, and <noscript> covers JS-disabled browsers.
@@ -140,7 +141,7 @@ class CookiePilot_Admin {
             <noscript>
                 <div class="notice notice-warning">
                     <p><?php esc_html_e('CookiePilot requires JavaScript. Please enable it to manage your consent banner, or open the web dashboard.', 'cookiepilot'); ?></p>
-                    <p><a href="<?php echo esc_url($panel_url); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html(COOKIEPILOT_PANEL_URL); ?></a></p>
+                    <p><a href="<?php echo esc_url($panel_url); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html(Config::get('panelUrl')); ?></a></p>
                 </div>
             </noscript>
         </div>
@@ -167,7 +168,7 @@ class CookiePilot_Admin {
         }
 
         $locale = determine_locale();
-        $candidate = COOKIEPILOT_PLUGIN_DIR . 'languages/cookiepilot-' . $locale . '-cookiepilot-admin.json';
+        $candidate = dirname(Config::get('filePath')) . '/languages/cookiepilot-' . $locale . '-cookiepilot-admin.json';
 
         if (file_exists($candidate)) {
             return $candidate;
@@ -382,7 +383,7 @@ class CookiePilot_Admin {
     public function rest_get_settings() {
         return rest_ensure_response([
             'success' => true,
-            'data' => CookiePilot_Settings::get_all_for_api(),
+            'data' => Settings::get_all_for_api(),
         ]);
     }
 
@@ -404,11 +405,11 @@ class CookiePilot_Admin {
         }
 
         if (isset($result['data'])) {
-            CookiePilot_Settings::set('mode', 'normal');
-            CookiePilot_Settings::set('access_token', $result['data']['accessToken']);
-            CookiePilot_Settings::set('refresh_token', $result['data']['refreshToken']);
-            CookiePilot_Settings::set('user_email', $result['data']['user']['email']);
-            CookiePilot_Settings::set('organization_name', $result['data']['user']['organizationName']);
+            Settings::set('mode', 'normal');
+            Settings::set('access_token', $result['data']['accessToken']);
+            Settings::set('refresh_token', $result['data']['refreshToken']);
+            Settings::set('user_email', $result['data']['user']['email']);
+            Settings::set('organization_name', $result['data']['user']['organizationName']);
         }
 
         return rest_ensure_response([
@@ -447,8 +448,8 @@ class CookiePilot_Admin {
         // Check if email verification is required (no tokens returned)
         if (isset($result['data']['requiresVerification']) && $result['data']['requiresVerification']) {
             // Store email for resend functionality
-            CookiePilot_Settings::set('pending_verification_email', $email);
-            CookiePilot_Settings::set('organization_name', $organization_name);
+            Settings::set('pending_verification_email', $email);
+            Settings::set('organization_name', $organization_name);
 
             return rest_ensure_response([
                 'success' => true,
@@ -462,11 +463,11 @@ class CookiePilot_Admin {
 
         // Legacy: if tokens are returned (email already verified or verification disabled)
         if (isset($result['data']['accessToken'])) {
-            CookiePilot_Settings::set('mode', 'normal');
-            CookiePilot_Settings::set('access_token', $result['data']['accessToken']);
-            CookiePilot_Settings::set('refresh_token', $result['data']['refreshToken']);
-            CookiePilot_Settings::set('user_email', $result['data']['user']['email']);
-            CookiePilot_Settings::set('organization_name', $organization_name);
+            Settings::set('mode', 'normal');
+            Settings::set('access_token', $result['data']['accessToken']);
+            Settings::set('refresh_token', $result['data']['refreshToken']);
+            Settings::set('user_email', $result['data']['user']['email']);
+            Settings::set('organization_name', $organization_name);
         }
 
         return rest_ensure_response([
@@ -493,15 +494,15 @@ class CookiePilot_Admin {
 
         // If verification successful, save tokens and login the user
         if (isset($result['data']['accessToken'])) {
-            CookiePilot_Settings::set('mode', 'normal');
-            CookiePilot_Settings::set('access_token', $result['data']['accessToken']);
-            CookiePilot_Settings::set('refresh_token', $result['data']['refreshToken']);
-            CookiePilot_Settings::set('user_email', $result['data']['user']['email']);
+            Settings::set('mode', 'normal');
+            Settings::set('access_token', $result['data']['accessToken']);
+            Settings::set('refresh_token', $result['data']['refreshToken']);
+            Settings::set('user_email', $result['data']['user']['email']);
             if (isset($result['data']['user']['organizationName'])) {
-                CookiePilot_Settings::set('organization_name', $result['data']['user']['organizationName']);
+                Settings::set('organization_name', $result['data']['user']['organizationName']);
             }
             // Clear pending verification email
-            CookiePilot_Settings::delete('pending_verification_email');
+            Settings::delete('pending_verification_email');
         }
 
         return rest_ensure_response([
@@ -518,7 +519,7 @@ class CookiePilot_Admin {
 
         if (empty($email)) {
             // Try to use stored pending email
-            $email = CookiePilot_Settings::get('pending_verification_email');
+            $email = Settings::get('pending_verification_email');
         }
 
         if (empty($email)) {
@@ -544,7 +545,7 @@ class CookiePilot_Admin {
      * REST: Logout
      */
     public function rest_logout() {
-        CookiePilot_Settings::clear_all();
+        Settings::clear_all();
 
         return rest_ensure_response([
             'success' => true,
@@ -561,7 +562,7 @@ class CookiePilot_Admin {
             return new WP_Error('invalid_params', 'Token is required', ['status' => 400]);
         }
 
-        $hostname = CookiePilot_Settings::get_site_hostname();
+        $hostname = Settings::get_site_hostname();
         $result = $this->api_client->activate_agency_token($token, $hostname);
 
         if (is_wp_error($result)) {
@@ -569,12 +570,12 @@ class CookiePilot_Admin {
         }
 
         if (isset($result['data'])) {
-            CookiePilot_Settings::set('mode', 'agency');
-            CookiePilot_Settings::set('agency_token', $token);
-            CookiePilot_Settings::set('domain_id', $result['data']['domain']['id']);
-            CookiePilot_Settings::set('api_key', $result['data']['domain']['apiKey']);
+            Settings::set('mode', 'agency');
+            Settings::set('agency_token', $token);
+            Settings::set('domain_id', $result['data']['domain']['id']);
+            Settings::set('api_key', $result['data']['domain']['apiKey']);
             if (isset($result['data']['agencyName'])) {
-                CookiePilot_Settings::set('organization_name', $result['data']['agencyName']);
+                Settings::set('organization_name', $result['data']['agencyName']);
             }
         }
 
@@ -588,7 +589,7 @@ class CookiePilot_Admin {
      * REST: Create domain
      */
     public function rest_create_domain(WP_REST_Request $request) {
-        $hostname = CookiePilot_Settings::get_site_hostname();
+        $hostname = Settings::get_site_hostname();
         $result = $this->api_client->create_domain($hostname);
 
         if (is_wp_error($result)) {
@@ -596,8 +597,8 @@ class CookiePilot_Admin {
         }
 
         if (isset($result['data'])) {
-            CookiePilot_Settings::set('domain_id', $result['data']['id']);
-            CookiePilot_Settings::set('api_key', $result['data']['apiKey']);
+            Settings::set('domain_id', $result['data']['id']);
+            Settings::set('api_key', $result['data']['apiKey']);
         }
 
         return rest_ensure_response([
@@ -649,7 +650,7 @@ class CookiePilot_Admin {
      * REST: Get domain for agency mode (uses API key, no domain ID needed)
      */
     public function rest_agency_get_domain(WP_REST_Request $request) {
-        if (!CookiePilot_Settings::is_agency_mode()) {
+        if (!Settings::is_agency_mode()) {
             return new WP_Error('not_agency_mode', 'Not in agency mode', ['status' => 400]);
         }
 
@@ -669,7 +670,7 @@ class CookiePilot_Admin {
      * REST: Update config for agency mode (uses API key, no domain ID needed)
      */
     public function rest_agency_update_config(WP_REST_Request $request) {
-        if (!CookiePilot_Settings::is_agency_mode()) {
+        if (!Settings::is_agency_mode()) {
             return new WP_Error('not_agency_mode', 'Not in agency mode', ['status' => 400]);
         }
 
@@ -752,30 +753,30 @@ class CookiePilot_Admin {
 
         // Save provided settings
         if (!empty($mode)) {
-            CookiePilot_Settings::set('mode', $mode);
+            Settings::set('mode', $mode);
         }
         if (!empty($access_token)) {
-            CookiePilot_Settings::set('access_token', $access_token);
+            Settings::set('access_token', $access_token);
         }
         if (!empty($refresh_token)) {
-            CookiePilot_Settings::set('refresh_token', $refresh_token);
+            Settings::set('refresh_token', $refresh_token);
         }
         if (!empty($domain_id)) {
-            CookiePilot_Settings::set('domain_id', $domain_id);
+            Settings::set('domain_id', $domain_id);
         }
         if (!empty($api_key)) {
-            CookiePilot_Settings::set('api_key', $api_key);
+            Settings::set('api_key', $api_key);
         }
         if (!empty($user_email)) {
-            CookiePilot_Settings::set('user_email', $user_email);
+            Settings::set('user_email', $user_email);
         }
         if (!empty($organization_name)) {
-            CookiePilot_Settings::set('organization_name', $organization_name);
+            Settings::set('organization_name', $organization_name);
         }
 
         return rest_ensure_response([
             'success' => true,
-            'data' => CookiePilot_Settings::get_all_for_api(),
+            'data' => Settings::get_all_for_api(),
         ]);
     }
 }

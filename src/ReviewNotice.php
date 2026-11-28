@@ -10,11 +10,9 @@
  * @package CookiePilot
  */
 
-if (!defined('ABSPATH')) {
-    exit;
-}
+namespace CookiePilot\WordPress;
 
-class CookiePilot_Review_Notice {
+class ReviewNotice {
     /** Option holding the Unix time the banner started running on this site. */
     const ACTIVE_SINCE_OPTION = 'cookiepilot_banner_active_since';
 
@@ -63,7 +61,7 @@ class CookiePilot_Review_Notice {
 
     /**
      * The banner runs on the front end whenever an API key is configured
-     * (see CookiePilot_Frontend). A new key restarts the clock, removing it
+     * (see Frontend). A new key restarts the clock, removing it
      * stops it.
      *
      * @param mixed $api_key Current API key.
@@ -89,7 +87,7 @@ class CookiePilot_Review_Notice {
      * @return int
      */
     private function active_since() {
-        if (empty(CookiePilot_Settings::get('api_key'))) {
+        if (empty(Settings::get('api_key'))) {
             return 0;
         }
         $since = (int) get_option(self::ACTIVE_SINCE_OPTION, 0);
