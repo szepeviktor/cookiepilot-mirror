@@ -1,0 +1,866 @@
+{
+  "translation-revision-date": "2026-05-29 00:00+0000",
+  "generator": "cookiepilot-admin-app",
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "lang": "pl_PL",
+        "plural-forms": "nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);"
+      },
+      "Log in to CookiePilot": [
+        "Zaloguj się do CookiePilot"
+      ],
+      "Email": [
+        "Email"
+      ],
+      "Password": [
+        "Hasło"
+      ],
+      "Logging in...": [
+        "Logowanie..."
+      ],
+      "Log In": [
+        "Zaloguj się"
+      ],
+      "Don't have an account? Sign up": [
+        "Nie masz konta? Zarejestruj się"
+      ],
+      "Have an agency code? Activate": [
+        "Masz kod agencji? Aktywuj"
+      ],
+      "Could not send the email": [
+        "Nie udało się wysłać emaila"
+      ],
+      "Check your inbox": [
+        "Sprawdź swoją skrzynkę"
+      ],
+      "We sent a verification link to:": [
+        "Wysłaliśmy link weryfikacyjny na adres:"
+      ],
+      "Click the link in the email to activate your account and sign in to the plugin automatically.": [
+        "Kliknij link w emailu, aby aktywować swoje konto i automatycznie zalogować się do wtyczki."
+      ],
+      "The email has been sent again!": [
+        "Email został wysłany ponownie!"
+      ],
+      "Sending...": [
+        "Wysyłanie..."
+      ],
+      "Resend": [
+        "Wyślij ponownie"
+      ],
+      "Change email address": [
+        "Zmień adres email"
+      ],
+      "Already have an account? Log in": [
+        "Masz już konto? Zaloguj się"
+      ],
+      "Create a CookiePilot account": [
+        "Utwórz konto CookiePilot"
+      ],
+      "Your Name": [
+        "Imię i nazwisko"
+      ],
+      "Organization Name": [
+        "Nazwa organizacji"
+      ],
+      "Min. 8 characters, one uppercase letter, one lowercase letter and one digit": [
+        "Min. 8 znaków, wielka litera, mała litera i cyfra"
+      ],
+      "Confirm password": [
+        "Potwierdź hasło"
+      ],
+      "Registering...": [
+        "Rejestracja..."
+      ],
+      "Create Account": [
+        "Zarejestruj się"
+      ],
+      "Activate agency code": [
+        "Aktywuj kod agencji"
+      ],
+      "Enter the installation code provided by your agency to set up CookiePilot for this site automatically.": [
+        "Wpisz kod instalacyjny otrzymany od agencji, aby automatycznie skonfigurować CookiePilot dla tej strony."
+      ],
+      "Domain": [
+        "Domena"
+      ],
+      "The domain is detected automatically": [
+        "Domena zostanie automatycznie wykryta"
+      ],
+      "Agency Code": [
+        "Kod agencji"
+      ],
+      "The code should start with cpat_ and contain 32 hex characters": [
+        "Kod powinien zaczynać się od cpat_ i zawierać 32 znaki hex"
+      ],
+      "Format: cpat_ + 32 characters (e.g. cpat_a1b2c3d4...)": [
+        "Format: cpat_ + 32 znaki (np. cpat_a1b2c3d4...)"
+      ],
+      "Activating...": [
+        "Aktywowanie..."
+      ],
+      "Activate": [
+        "Aktywuj"
+      ],
+      "Verification failed": [
+        "Weryfikacja nie powiodła się"
+      ],
+      "Loading...": [
+        "Ładowanie..."
+      ],
+      "Email verified!": [
+        "Email zweryfikowany!"
+      ],
+      "Your account has been activated. You will be signed in shortly...": [
+        "Twoje konto zostało aktywowane. Za chwilę zostaniesz zalogowany..."
+      ],
+      "Back to login": [
+        "Wróć do logowania"
+      ],
+      "Verifying email...": [
+        "Weryfikacja emaila..."
+      ],
+      "Please wait while we verify your account.": [
+        "Proszę czekać, trwa weryfikacja Twojego konta."
+      ],
+      "Activation complete!": [
+        "Aktywacja zakończona!"
+      ],
+      "The domain has been successfully linked to the agency account": [
+        "Domena została pomyślnie połączona z kontem agencji"
+      ],
+      "API Key:": [
+        "Klucz API:"
+      ],
+      "Save this key - it is shown only once!": [
+        "Zapisz ten klucz - jest pokazywany tylko raz!"
+      ],
+      "The cookie banner is now active on your site. You can configure it by signing in to your CookiePilot account in the panel or by contacting the agency.": [
+        "Banner cookie jest teraz aktywny na Twojej stronie. Możesz go skonfigurować logując się na konto w panelu CookiePilot lub kontaktując się z agencją."
+      ],
+      "Refresh page": [
+        "Odśwież stronę"
+      ],
+      "Agency": [
+        "Agencja"
+      ],
+      "Cookie banner has been synchronized and is now active on the site.": [
+        "Cookie banner został zsynchronizowany i jest teraz aktywny na stronie."
+      ],
+      "Domain %s has been added. Cookie banner is now active!": [
+        "Domena %s została dodana. Cookie banner jest teraz aktywny!"
+      ],
+      "Failed to add domain": [
+        "Błąd dodawania domeny"
+      ],
+      "Failed to open checkout": [
+        "Błąd otwierania płatności"
+      ],
+      "Failed to open the portal": [
+        "Błąd otwierania portalu"
+      ],
+      "Status": [
+        "Status"
+      ],
+      "Plan:": [
+        "Plan:"
+      ],
+      "Domain limit:": [
+        "Limit domen:"
+      ],
+      "Pageviews (this month):": [
+        "Odsłony (ten miesiąc):"
+      ],
+      "Mode:": [
+        "Tryb:"
+      ],
+      "This site (%s)": [
+        "Ta strona (%s)"
+      ],
+      "Synchronizing cookie banner...": [
+        "Synchronizowanie cookie bannera..."
+      ],
+      "Status:": [
+        "Status:"
+      ],
+      "Active": [
+        "Aktywna"
+      ],
+      "Inactive": [
+        "Nieaktywna"
+      ],
+      "Configure banner": [
+        "Konfiguruj banner"
+      ],
+      "Re-sync": [
+        "Ponownie zsynchronizuj"
+      ],
+      "This site is not yet connected to CookiePilot.": [
+        "Ta strona nie jest jeszcze połączona z CookiePilot."
+      ],
+      "Adding...": [
+        "Dodawanie..."
+      ],
+      "Add this domain": [
+        "Dodaj tę domenę"
+      ],
+      "All domains": [
+        "Wszystkie domeny"
+      ],
+      "Edit": [
+        "Edytuj"
+      ],
+      "Current plan": [
+        "Aktualny plan"
+      ],
+      "Renewal:": [
+        "Odnowienie:"
+      ],
+      "Manage subscription": [
+        "Zarządzaj subskrypcją"
+      ],
+      "Upgrade": [
+        "Upgrade"
+      ],
+      "%s zł/mo.": [
+        "%s zł/mies."
+      ],
+      "%s zł/yr.": [
+        "%s zł/rok"
+      ],
+      "Logged in as:": [
+        "Zalogowany jako:"
+      ],
+      "Log Out": [
+        "Wyloguj"
+      ],
+      "Overview": [
+        "Przegląd"
+      ],
+      "Configuration": [
+        "Konfiguracja"
+      ],
+      "Billing": [
+        "Płatności"
+      ],
+      "Request failed": [
+        "Żądanie nie powiodło się"
+      ],
+      "Failed to load configuration": [
+        "Nie udało się pobrać konfiguracji"
+      ],
+      "Failed to save": [
+        "Nie udało się zapisać konfiguracji"
+      ],
+      "Failed to disconnect the domain": [
+        "Nie udało się odłączyć domeny"
+      ],
+      "Loading configuration...": [
+        "Ładowanie konfiguracji..."
+      ],
+      "Domain configured by an agency": [
+        "Domena skonfigurowana przez agencję"
+      ],
+      "Managed by:": [
+        "Zarządzane przez:"
+      ],
+      "Disconnect domain": [
+        "Odłącz domenę"
+      ],
+      "API Key": [
+        "Klucz API"
+      ],
+      "Banner Configuration": [
+        "Konfiguracja bannera"
+      ],
+      "You can customize the cookie banner's appearance. Changes are applied to the site automatically.": [
+        "Możesz dostosować wygląd banera cookie. Zmiany zostaną automatycznie zastosowane na stronie."
+      ],
+      "Disconnect domain?": [
+        "Odłączyć domenę?"
+      ],
+      "After disconnecting, the cookie banner will stop working on this site. You will need to set up the plugin again or ask the agency for a new activation code.": [
+        "Po odłączeniu domeny banner cookie przestanie działać na tej stronie. Będziesz musiał ponownie skonfigurować wtyczkę lub poprosić agencję o nowy kod aktywacyjny."
+      ],
+      "Cancel": [
+        "Anuluj"
+      ],
+      "Disconnect": [
+        "Odłącz"
+      ],
+      "Configuration saved": [
+        "Konfiguracja została zapisana"
+      ],
+      "Could not load the configuration": [
+        "Nie można załadować konfiguracji"
+      ],
+      "Banner position": [
+        "Pozycja bannera"
+      ],
+      "Bottom": [
+        "Na dole"
+      ],
+      "Top": [
+        "Na górze"
+      ],
+      "Center": [
+        "Na środku"
+      ],
+      "Layout": [
+        "Układ"
+      ],
+      "Bar": [
+        "Pasek"
+      ],
+      "Box": [
+        "Box"
+      ],
+      "Modal": [
+        "Modal"
+      ],
+      "Script autoblocking": [
+        "Autoblokowanie skryptów"
+      ],
+      "Off: the CMP does not touch existing scripts. On: recognized trackers are paused until consent.": [
+        "Wyłączone: CMP nie ingeruje w istniejące skrypty. Włączone: rozpoznane trackery są wstrzymane do zgody."
+      ],
+      "Consent button": [
+        "Przycisk zgód"
+      ],
+      "Show button to reopen consent settings": [
+        "Pokaż przycisk do ponownego otwarcia ustawień zgód"
+      ],
+      "Small button in the corner allowing users to change settings": [
+        "Mały przycisk w rogu ekranu pozwalający użytkownikowi zmienić ustawienia"
+      ],
+      "Button position": [
+        "Pozycja przycisku"
+      ],
+      "Bottom left corner": [
+        "Lewy dolny róg"
+      ],
+      "Bottom right corner": [
+        "Prawy dolny róg"
+      ],
+      "Polish": [
+        "Polski"
+      ],
+      "English": [
+        "English"
+      ],
+      "Banner": [
+        "Banner"
+      ],
+      "Title": [
+        "Tytuł"
+      ],
+      "Description": [
+        "Opis"
+      ],
+      "Buttons": [
+        "Przyciski"
+      ],
+      "Accept All": [
+        "Akceptuj wszystkie"
+      ],
+      "Reject All": [
+        "Odrzuć wszystkie"
+      ],
+      "Settings": [
+        "Ustawienia"
+      ],
+      "Save": [
+        "Zapisz"
+      ],
+      "Categories": [
+        "Kategorie"
+      ],
+      "Necessary": [
+        "Niezbędne"
+      ],
+      "Analytics": [
+        "Analityczne"
+      ],
+      "Marketing": [
+        "Marketingowe"
+      ],
+      "Preferences": [
+        "Preferencje"
+      ],
+      "%s - Title": [
+        "%s - Tytuł"
+      ],
+      "%s - Description": [
+        "%s - Opis"
+      ],
+      "Primary color": [
+        "Kolor główny"
+      ],
+      "Button text": [
+        "Tekst na przycisku"
+      ],
+      "Background": [
+        "Tło"
+      ],
+      "Text": [
+        "Tekst"
+      ],
+      "Border": [
+        "Obramowanie"
+      ],
+      "Preview": [
+        "Podgląd"
+      ],
+      "Google Consent Mode": [
+        "Google Consent Mode"
+      ],
+      "Enable Google Consent Mode v2": [
+        "Włącz Google Consent Mode v2"
+      ],
+      "Automatically communicates consent status to Google Analytics and Google Ads": [
+        "Automatycznie komunikuje status zgody do Google Analytics i Google Ads"
+      ],
+      "Consent cookie": [
+        "Ciasteczko zgody"
+      ],
+      "Cookie name": [
+        "Nazwa ciasteczka"
+      ],
+      "Expiry (days)": [
+        "Ważność (dni)"
+      ],
+      "Glassmorphism": [
+        "Glassmorphism"
+      ],
+      "Frosted glass effect with background blur": [
+        "Efekt matowego szkła z rozmyciem tła"
+      ],
+      "Blur:": [
+        "Rozmycie:"
+      ],
+      "Opacity:": [
+        "Przezroczystość:"
+      ],
+      "Floating Card 3D": [
+        "Floating Card 3D"
+      ],
+      "Elevation effect with layered shadows": [
+        "Efekt uniesienia z warstwowymi cieniami"
+      ],
+      "Shadow depth": [
+        "Głębokość cienia"
+      ],
+      "Subtle": [
+        "Delikatny"
+      ],
+      "Medium": [
+        "Średni"
+      ],
+      "High": [
+        "Wysoki"
+      ],
+      "Gradient Accents": [
+        "Gradient Accents"
+      ],
+      "Gradients on buttons and borders": [
+        "Gradienty na przyciskach i ramkach"
+      ],
+      "Apply to": [
+        "Zastosuj do"
+      ],
+      "Both": [
+        "Oba"
+      ],
+      "Gradient end color": [
+        "Kolor końcowy gradientu"
+      ],
+      "Auto (lighter primary)": [
+        "Auto (jasniejszy primary)"
+      ],
+      "Gradient angle:": [
+        "Kąt gradientu:"
+      ],
+      "Entry animation": [
+        "Animacja wejścia"
+      ],
+      "Animation when showing banner": [
+        "Animacja przy pokazywaniu bannera"
+      ],
+      "Animation type": [
+        "Typ animacji"
+      ],
+      "Slide Up": [
+        "Slide Up"
+      ],
+      "Slide Down": [
+        "Slide Down"
+      ],
+      "Fade": [
+        "Fade"
+      ],
+      "Duration:": [
+        "Czas trwania:"
+      ],
+      "Toggle animation": [
+        "Animacja przełączników"
+      ],
+      "Effect on consent toggles": [
+        "Efekt na przełącznikach zgód"
+      ],
+      "Spring": [
+        "Sprężysta"
+      ],
+      "Smooth": [
+        "Płynna"
+      ],
+      "Visual effects are optional and have graceful fallback on older browsers. Glassmorphism requires backdrop-filter support (92%+ of browsers).": [
+        "Efekty wizualne są opcjonalne i mają graceful fallback na starszych przeglądarkach. Glassmorphism wymaga wsparcia dla backdrop-filter (92%+ przeglądarek)."
+      ],
+      "Back": [
+        "Wróć"
+      ],
+      "General": [
+        "Ogólne"
+      ],
+      "Texts": [
+        "Teksty"
+      ],
+      "Colors": [
+        "Kolory"
+      ],
+      "Effects": [
+        "Efekty"
+      ],
+      "Advanced": [
+        "Zaawansowane"
+      ],
+      "Saving...": [
+        "Zapisywanie..."
+      ],
+      "Save configuration": [
+        "Zapisz konfigurację"
+      ],
+      "Style": [
+        "Styl"
+      ],
+      "Overlay (modal backdrop)": [
+        "Nakładka (tło modala)"
+      ],
+      "Layout & spacing": [
+        "Układ i odstępy"
+      ],
+      "Corner radius": [
+        "Zaokrąglenie rogów"
+      ],
+      "Max width": [
+        "Maksymalna szerokość"
+      ],
+      "Padding": [
+        "Wewnętrzny odstęp"
+      ],
+      "Font family": [
+        "Czcionka"
+      ],
+      "Default (theme)": [
+        "Domyślna (motyw)"
+      ],
+      "Typography": [
+        "Typografia"
+      ],
+      "Title size": [
+        "Rozmiar tytułu"
+      ],
+      "Title weight": [
+        "Grubość tytułu"
+      ],
+      "Description size": [
+        "Rozmiar opisu"
+      ],
+      "Description color": [
+        "Kolor opisu"
+      ],
+      "Button radius": [
+        "Zaokrąglenie przycisków"
+      ],
+      "Button height": [
+        "Wysokość przycisku"
+      ],
+      "Button text size": [
+        "Rozmiar tekstu przycisku"
+      ],
+      "Button layout": [
+        "Układ przycisków"
+      ],
+      "Horizontal": [
+        "Poziomy"
+      ],
+      "Vertical": [
+        "Pionowy"
+      ],
+      "Settings button style": [
+        "Styl przycisku ustawień"
+      ],
+      "Reject button style": [
+        "Styl przycisku odrzucenia"
+      ],
+      "Outlined": [
+        "Obrys"
+      ],
+      "Ghost": [
+        "Przezroczysty"
+      ],
+      "Link": [
+        "Link"
+      ],
+      "Icon": [
+        "Ikona"
+      ],
+      "Show icon": [
+        "Pokaż ikonę"
+      ],
+      "Display a small emoji icon next to the banner title": [
+        "Wyświetl małą ikonę emoji obok tytułu bannera"
+      ],
+      "Icon (emoji)": [
+        "Ikona (emoji)"
+      ],
+      "Icon size": [
+        "Rozmiar ikony"
+      ],
+      "Default consent state before the visitor chooses (GDPR requires denied):": [
+        "Domyślny stan zgody, zanim odwiedzający dokona wyboru (RODO wymaga odmowy):"
+      ],
+      "Grant analytics_storage by default": [
+        "Domyślnie zezwalaj na analytics_storage"
+      ],
+      "Grant ad_storage by default": [
+        "Domyślnie zezwalaj na ad_storage"
+      ],
+      "Grant ad_user_data by default": [
+        "Domyślnie zezwalaj na ad_user_data"
+      ],
+      "Grant ad_personalization by default": [
+        "Domyślnie zezwalaj na ad_personalization"
+      ],
+      "Wait for update": [
+        "Czas oczekiwania na aktualizację"
+      ],
+      "Accessibility": [
+        "Dostępność"
+      ],
+      "WCAG 2.1 AA mode": [
+        "Tryb WCAG 2.1 AA"
+      ],
+      "Stronger contrast, visible focus rings and ARIA labels for screen readers": [
+        "Mocniejszy kontrast, widoczne obramowania fokusu i etykiety ARIA dla czytników ekranu"
+      ],
+      "Domains": [
+        "Domeny"
+      ],
+      "Plans": [
+        "Plany"
+      ],
+      "Current": [
+        "Aktualny"
+      ],
+      "Unlimited domains": [
+        "Nieograniczona liczba domen"
+      ],
+      "Up to %s domains": [
+        "Do %s domen"
+      ],
+      "Your current plan": [
+        "Twój obecny plan"
+      ],
+      "I accept the {terms} and the {privacy}": [
+        "Akceptuję {terms} i {privacy}"
+      ],
+      "terms": [
+        "regulamin"
+      ],
+      "privacy policy": [
+        "politykę prywatności"
+      ],
+      "For growing businesses": [
+        "Dla rozwijających się firm"
+      ],
+      "For larger organizations": [
+        "Dla większych organizacji"
+      ],
+      "1 domain": [
+        "1 domena"
+      ],
+      "Unlimited pageviews": [
+        "Nielimitowane odsłony"
+      ],
+      "Daily auto-scan": [
+        "Codzienny auto-skan"
+      ],
+      "Visual banner builder": [
+        "Wizualny kreator banera"
+      ],
+      "Google Consent Mode v2": [
+        "Google Consent Mode v2"
+      ],
+      "Email & chat support": [
+        "Wsparcie e-mail i chat"
+      ],
+      "5 domains": [
+        "5 domen"
+      ],
+      "Everything in Pro": [
+        "Wszystko z planu Pro"
+      ],
+      "Priority support": [
+        "Wsparcie priorytetowe"
+      ],
+      "White-label": [
+        "White-label"
+      ],
+      "API access": [
+        "Dostęp do API"
+      ],
+      "Dedicated account manager": [
+        "Dedykowany opiekun"
+      ],
+      "SLA": [
+        "SLA"
+      ],
+      "Custom integrations": [
+        "Integracje na zamówienie"
+      ],
+      "Bestseller": [
+        "Bestseller"
+      ],
+      "All prices are net. Annual billing: 2 months free.": [
+        "Wszystkie ceny netto. Przy płatności rocznej 2 miesiące gratis."
+      ],
+      "Templates": [
+        "Szablony"
+      ],
+      "Pick a ready-made banner design.": [
+        "Wybierz gotowy projekt banera."
+      ],
+      "Available on paid plans": [
+        "Dostępne w planach płatnych"
+      ],
+      "Template applied. Review and save.": [
+        "Zastosowano szablon. Sprawdź i zapisz."
+      ],
+      "Upgrade to unlock all banner designs.": [
+        "Przejdź na wyższy plan, aby odblokować wszystkie projekty."
+      ],
+      "Free": [
+        "Darmowy"
+      ],
+      "WooCommerce": [
+        "WooCommerce"
+      ],
+      "WooCommerce-safe consent settings applied.": [
+        "Zastosowano ustawienia zgód bezpieczne dla WooCommerce."
+      ],
+      "Tracker blocking enabled.": [
+        "Blokowanie trackerów włączone."
+      ],
+      "Consent Mode defaults set to denied.": [
+        "Domyślne Consent Mode ustawione na „odmowa”."
+      ],
+      "Loading WooCommerce status...": [
+        "Wczytywanie statusu WooCommerce..."
+      ],
+      "WooCommerce store": [
+        "Sklep WooCommerce"
+      ],
+      "WooCommerce detected. The consent banner and Google Consent Mode defaults load on every page — including cart and checkout — without blocking WooCommerce or payment scripts.": [
+        "Wykryto WooCommerce. Banner zgód i domyślne Google Consent Mode ładują się na każdej stronie — w tym w koszyku i przy kasie — bez blokowania skryptów WooCommerce ani płatności."
+      ],
+      "WooCommerce is not active on this site.": [
+        "WooCommerce nie jest aktywne na tej stronie."
+      ],
+      "Not found": [
+        "Nie znaleziono"
+      ],
+      "No trackers before consent": [
+        "Brak trackerów przed zgodą"
+      ],
+      "These checks confirm your store sets analytics and advertising tags to denied until a visitor consents.": [
+        "Te punkty potwierdzają, że sklep ustawia tagi analityczne i reklamowe na „odmowa” do czasu wyrażenia zgody przez odwiedzającego."
+      ],
+      "Consent defaults set to denied (Google Consent Mode v2)": [
+        "Domyślne zgody ustawione na „odmowa” (Google Consent Mode v2)"
+      ],
+      "The inline stub denies analytics_storage, ad_storage, ad_user_data and ad_personalization before any Google tag runs.": [
+        "Wbudowany skrypt odmawia analytics_storage, ad_storage, ad_user_data i ad_personalization, zanim uruchomi się jakikolwiek tag Google."
+      ],
+      "Consent Mode is not denying every storage type by default. Required for GDPR before consent.": [
+        "Consent Mode nie odmawia domyślnie wszystkich typów pamięci. Wymagane przez RODO przed zgodą."
+      ],
+      "Set to denied": [
+        "Ustaw na „odmowa”"
+      ],
+      "Analytics & advertising trackers blocked until consent": [
+        "Trackery analityczne i reklamowe zablokowane do czasu zgody"
+      ],
+      "Recognised GA4, Google Ads and Meta Pixel requests are paused until the visitor accepts.": [
+        "Rozpoznane żądania GA4, Google Ads i Meta Pixel są wstrzymane do czasu akceptacji przez odwiedzającego."
+      ],
+      "Script autoblocking is off, so trackers can fire before consent. Turn it on for a compliant store.": [
+        "Automatyczne blokowanie skryptów jest wyłączone, więc trackery mogą uruchomić się przed zgodą. Włącz je, aby sklep był zgodny z przepisami."
+      ],
+      "Enable blocking": [
+        "Włącz blokowanie"
+      ],
+      "WooCommerce cart & checkout stay functional": [
+        "Koszyk i kasa WooCommerce działają poprawnie"
+      ],
+      "Cart and session cookies are treated as strictly necessary, so they are never blocked — checkout is not broken.": [
+        "Pliki cookie koszyka i sesji są traktowane jako niezbędne, więc nigdy nie są blokowane — kasa nie zostaje zepsuta."
+      ],
+      "Paused before consent": [
+        "Wstrzymane przed zgodą"
+      ],
+      "Always allowed (necessary)": [
+        "Zawsze dozwolone (niezbędne)"
+      ],
+      "Store is consent-ready": [
+        "Sklep gotowy pod zgody"
+      ],
+      "Applying...": [
+        "Stosowanie..."
+      ],
+      "Apply WooCommerce-safe settings": [
+        "Zastosuj ustawienia bezpieczne dla WooCommerce"
+      ],
+      "Open banner editor": [
+        "Otwórz edytor bannera"
+      ],
+      "\"Apply WooCommerce-safe settings\" turns on autoblocking and denies all Consent Mode defaults. Pick the \"WooCommerce Shop\" template in the banner editor for a matching design.": [
+        "„Zastosuj ustawienia bezpieczne dla WooCommerce” włącza automatyczne blokowanie i odmawia wszystkich domyślnych Consent Mode. Wybierz szablon „WooCommerce Shop” w edytorze bannera, aby dopasować wygląd."
+      ],
+      "Detected tracking plugins": [
+        "Wykryte wtyczki śledzące"
+      ],
+      "Tags from these plugins should fire only after consent. CookiePilot's Consent Mode signal and autoblocking gate them automatically.": [
+        "Tagi z tych wtyczek powinny uruchamiać się dopiero po zgodzie. Sygnał Consent Mode i automatyczne blokowanie CookiePilot kontrolują je automatycznie."
+      ],
+      "Consent Mode aware": [
+        "Obsługuje Consent Mode"
+      ],
+      "Integrated with CookiePilot": [
+        "Zintegrowane z CookiePilot"
+      ],
+      "Gated by autoblocking": [
+        "Kontrolowane przez autoblokowanie"
+      ],
+      "Cookie declaration, audit & DSAR": [
+        "Deklaracja cookies, audyt i DSAR"
+      ],
+      "The daily cookie scan, the public cookie declaration, the consent audit log and data-subject (DSAR) exports run server-side and are managed from your CookiePilot dashboard.": [
+        "Codzienne skanowanie cookies, publiczna deklaracja cookies, dziennik audytu zgód oraz eksporty DSAR działają po stronie serwera i są zarządzane z panelu CookiePilot."
+      ]
+    }
+  }
+}

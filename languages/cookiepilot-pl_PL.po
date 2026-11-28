@@ -1,0 +1,1192 @@
+# Copyright (C) 2026 CookiePilot
+# This file is distributed under the same license as the CookiePilot plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: CookiePilot 1.6.0\n"
+"Report-Msgid-Bugs-To: https://cookiepilot.io\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: cookiepilot\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+#. PHP (admin menu, plugin meta)
+msgid "CookiePilot"
+msgstr "CookiePilot"
+
+msgid "GDPR-compliant cookie consent management with full customization and Google Consent Mode v2 support."
+msgstr "Zarządzanie zgodami na pliki cookie zgodne z RODO, z pełną personalizacją i obsługą Google Consent Mode v2."
+
+#. PHP (admin screen fallback, review request)
+msgid "Loading CookiePilot…"
+msgstr "Ładowanie CookiePilot…"
+
+msgid "Taking longer than expected? The admin panel could not start."
+msgstr "To trwa dłużej niż zwykle? Panel administracyjny nie mógł się uruchomić."
+
+msgid "Open the CookiePilot dashboard"
+msgstr "Otwórz panel CookiePilot"
+
+msgid "Contact support"
+msgstr "Skontaktuj się z pomocą techniczną"
+
+msgid "CookiePilot requires JavaScript. Please enable it to manage your consent banner, or open the web dashboard."
+msgstr "CookiePilot wymaga JavaScriptu. Włącz go, aby zarządzać banerem zgód, albo otwórz panel w przeglądarce."
+
+msgid "Your CookiePilot banner has been running for two weeks."
+msgstr "Twój baner CookiePilot działa już od dwóch tygodni."
+
+msgid "If the plugin is useful to you, a short, honest review on WordPress.org helps other site owners decide whether it fits their needs."
+msgstr "Jeśli wtyczka Ci się przydaje, krótka, szczera opinia na WordPress.org pomoże innym właścicielom stron ocenić, czy będzie dla nich odpowiednia."
+
+msgid "Write a review on WordPress.org"
+msgstr "Napisz opinię na WordPress.org"
+
+msgid "Maybe later"
+msgstr "Może później"
+
+msgid "Don't show this again"
+msgstr "Nie pokazuj więcej"
+
+msgid "You are not allowed to do this."
+msgstr "Nie masz uprawnień do wykonania tej czynności."
+
+#. JavaScript (admin-app React UI)
+#: admin-app
+msgid "Log in to CookiePilot"
+msgstr "Zaloguj się do CookiePilot"
+
+#: admin-app
+msgid "Email"
+msgstr "Email"
+
+#: admin-app
+msgid "Password"
+msgstr "Hasło"
+
+#: admin-app
+msgid "Logging in..."
+msgstr "Logowanie..."
+
+#: admin-app
+msgid "Log In"
+msgstr "Zaloguj się"
+
+#: admin-app
+msgid "Don't have an account? Sign up"
+msgstr "Nie masz konta? Zarejestruj się"
+
+#: admin-app
+msgid "Have an agency code? Activate"
+msgstr "Masz kod agencji? Aktywuj"
+
+#: admin-app
+msgid "Could not send the email"
+msgstr "Nie udało się wysłać emaila"
+
+#: admin-app
+msgid "Check your inbox"
+msgstr "Sprawdź swoją skrzynkę"
+
+#: admin-app
+msgid "We sent a verification link to:"
+msgstr "Wysłaliśmy link weryfikacyjny na adres:"
+
+#: admin-app
+msgid "Click the link in the email to activate your account and sign in to the plugin automatically."
+msgstr "Kliknij link w emailu, aby aktywować swoje konto i automatycznie zalogować się do wtyczki."
+
+#: admin-app
+msgid "The email has been sent again!"
+msgstr "Email został wysłany ponownie!"
+
+#: admin-app
+msgid "Sending..."
+msgstr "Wysyłanie..."
+
+#: admin-app
+msgid "Resend"
+msgstr "Wyślij ponownie"
+
+#: admin-app
+msgid "Change email address"
+msgstr "Zmień adres email"
+
+#: admin-app
+msgid "Already have an account? Log in"
+msgstr "Masz już konto? Zaloguj się"
+
+#: admin-app
+msgid "Create a CookiePilot account"
+msgstr "Utwórz konto CookiePilot"
+
+#: admin-app
+msgid "Your Name"
+msgstr "Imię i nazwisko"
+
+#: admin-app
+msgid "Organization Name"
+msgstr "Nazwa organizacji"
+
+#: admin-app
+msgid "Min. 8 characters, one uppercase letter, one lowercase letter and one digit"
+msgstr "Min. 8 znaków, wielka litera, mała litera i cyfra"
+
+#: admin-app
+msgid "Confirm password"
+msgstr "Potwierdź hasło"
+
+#: admin-app
+msgid "Registering..."
+msgstr "Rejestracja..."
+
+#: admin-app
+msgid "Create Account"
+msgstr "Zarejestruj się"
+
+#: admin-app
+msgid "Activate agency code"
+msgstr "Aktywuj kod agencji"
+
+#: admin-app
+msgid "Enter the installation code provided by your agency to set up CookiePilot for this site automatically."
+msgstr "Wpisz kod instalacyjny otrzymany od agencji, aby automatycznie skonfigurować CookiePilot dla tej strony."
+
+#: admin-app
+msgid "Domain"
+msgstr "Domena"
+
+#: admin-app
+msgid "The domain is detected automatically"
+msgstr "Domena zostanie automatycznie wykryta"
+
+#: admin-app
+msgid "Agency Code"
+msgstr "Kod agencji"
+
+#: admin-app
+msgid "The code should start with cpat_ and contain 32 hex characters"
+msgstr "Kod powinien zaczynać się od cpat_ i zawierać 32 znaki hex"
+
+#: admin-app
+msgid "Format: cpat_ + 32 characters (e.g. cpat_a1b2c3d4...)"
+msgstr "Format: cpat_ + 32 znaki (np. cpat_a1b2c3d4...)"
+
+#: admin-app
+msgid "Activating..."
+msgstr "Aktywowanie..."
+
+#: admin-app
+msgid "Activate"
+msgstr "Aktywuj"
+
+#: admin-app
+msgid "Verification failed"
+msgstr "Weryfikacja nie powiodła się"
+
+#: admin-app
+msgid "Loading..."
+msgstr "Ładowanie..."
+
+#: admin-app
+msgid "Email verified!"
+msgstr "Email zweryfikowany!"
+
+#: admin-app
+msgid "Your account has been activated. You will be signed in shortly..."
+msgstr "Twoje konto zostało aktywowane. Za chwilę zostaniesz zalogowany..."
+
+#: admin-app
+msgid "Back to login"
+msgstr "Wróć do logowania"
+
+#: admin-app
+msgid "Verifying email..."
+msgstr "Weryfikacja emaila..."
+
+#: admin-app
+msgid "Please wait while we verify your account."
+msgstr "Proszę czekać, trwa weryfikacja Twojego konta."
+
+#: admin-app
+msgid "Activation complete!"
+msgstr "Aktywacja zakończona!"
+
+#: admin-app
+msgid "The domain has been successfully linked to the agency account"
+msgstr "Domena została pomyślnie połączona z kontem agencji"
+
+#: admin-app
+msgid "API Key:"
+msgstr "Klucz API:"
+
+#: admin-app
+msgid "Save this key - it is shown only once!"
+msgstr "Zapisz ten klucz - jest pokazywany tylko raz!"
+
+#: admin-app
+msgid "The cookie banner is now active on your site. You can configure it by signing in to your CookiePilot account in the panel or by contacting the agency."
+msgstr "Banner cookie jest teraz aktywny na Twojej stronie. Możesz go skonfigurować logując się na konto w panelu CookiePilot lub kontaktując się z agencją."
+
+#: admin-app
+msgid "Refresh page"
+msgstr "Odśwież stronę"
+
+#: admin-app
+msgid "Agency"
+msgstr "Agencja"
+
+#: admin-app
+msgid "Cookie banner has been synchronized and is now active on the site."
+msgstr "Cookie banner został zsynchronizowany i jest teraz aktywny na stronie."
+
+#: admin-app
+msgid "Domain %s has been added. Cookie banner is now active!"
+msgstr "Domena %s została dodana. Cookie banner jest teraz aktywny!"
+
+#: admin-app
+msgid "Failed to add domain"
+msgstr "Błąd dodawania domeny"
+
+#: admin-app
+msgid "Failed to open checkout"
+msgstr "Błąd otwierania płatności"
+
+#: admin-app
+msgid "Failed to open the portal"
+msgstr "Błąd otwierania portalu"
+
+#: admin-app
+msgid "Status"
+msgstr "Status"
+
+#: admin-app
+msgid "Plan:"
+msgstr "Plan:"
+
+#: admin-app
+msgid "Domain limit:"
+msgstr "Limit domen:"
+
+#: admin-app
+msgid "Pageviews (this month):"
+msgstr "Odsłony (ten miesiąc):"
+
+#: admin-app
+msgid "Mode:"
+msgstr "Tryb:"
+
+#: admin-app
+msgid "This site (%s)"
+msgstr "Ta strona (%s)"
+
+#: admin-app
+msgid "Synchronizing cookie banner..."
+msgstr "Synchronizowanie cookie bannera..."
+
+#: admin-app
+msgid "Status:"
+msgstr "Status:"
+
+#: admin-app
+msgid "Active"
+msgstr "Aktywna"
+
+#: admin-app
+msgid "Inactive"
+msgstr "Nieaktywna"
+
+#: admin-app
+msgid "Configure banner"
+msgstr "Konfiguruj banner"
+
+#: admin-app
+msgid "Re-sync"
+msgstr "Ponownie zsynchronizuj"
+
+#: admin-app
+msgid "This site is not yet connected to CookiePilot."
+msgstr "Ta strona nie jest jeszcze połączona z CookiePilot."
+
+#: admin-app
+msgid "Adding..."
+msgstr "Dodawanie..."
+
+#: admin-app
+msgid "Add this domain"
+msgstr "Dodaj tę domenę"
+
+#: admin-app
+msgid "All domains"
+msgstr "Wszystkie domeny"
+
+#: admin-app
+msgid "Edit"
+msgstr "Edytuj"
+
+#: admin-app
+msgid "Current plan"
+msgstr "Aktualny plan"
+
+#: admin-app
+msgid "Renewal:"
+msgstr "Odnowienie:"
+
+#: admin-app
+msgid "Manage subscription"
+msgstr "Zarządzaj subskrypcją"
+
+#: admin-app
+msgid "Upgrade"
+msgstr "Upgrade"
+
+#: admin-app
+msgid "%s zł/mo."
+msgstr "%s zł/mies."
+
+#: admin-app
+msgid "%s zł/yr."
+msgstr "%s zł/rok"
+
+#: admin-app
+msgid "Logged in as:"
+msgstr "Zalogowany jako:"
+
+#: admin-app
+msgid "Log Out"
+msgstr "Wyloguj"
+
+#: admin-app
+msgid "Overview"
+msgstr "Przegląd"
+
+#: admin-app
+msgid "Configuration"
+msgstr "Konfiguracja"
+
+#: admin-app
+msgid "Billing"
+msgstr "Płatności"
+
+#: admin-app
+msgid "Request failed"
+msgstr "Żądanie nie powiodło się"
+
+#: admin-app
+msgid "Failed to load configuration"
+msgstr "Nie udało się pobrać konfiguracji"
+
+#: admin-app
+msgid "Failed to save"
+msgstr "Nie udało się zapisać konfiguracji"
+
+#: admin-app
+msgid "Failed to disconnect the domain"
+msgstr "Nie udało się odłączyć domeny"
+
+#: admin-app
+msgid "Loading configuration..."
+msgstr "Ładowanie konfiguracji..."
+
+#: admin-app
+msgid "Domain configured by an agency"
+msgstr "Domena skonfigurowana przez agencję"
+
+#: admin-app
+msgid "Managed by:"
+msgstr "Zarządzane przez:"
+
+#: admin-app
+msgid "Disconnect domain"
+msgstr "Odłącz domenę"
+
+#: admin-app
+msgid "API Key"
+msgstr "Klucz API"
+
+#: admin-app
+msgid "Banner Configuration"
+msgstr "Konfiguracja bannera"
+
+#: admin-app
+msgid "You can customize the cookie banner's appearance. Changes are applied to the site automatically."
+msgstr "Możesz dostosować wygląd banera cookie. Zmiany zostaną automatycznie zastosowane na stronie."
+
+#: admin-app
+msgid "Disconnect domain?"
+msgstr "Odłączyć domenę?"
+
+#: admin-app
+msgid "After disconnecting, the cookie banner will stop working on this site. You will need to set up the plugin again or ask the agency for a new activation code."
+msgstr "Po odłączeniu domeny banner cookie przestanie działać na tej stronie. Będziesz musiał ponownie skonfigurować wtyczkę lub poprosić agencję o nowy kod aktywacyjny."
+
+#: admin-app
+msgid "Cancel"
+msgstr "Anuluj"
+
+#: admin-app
+msgid "Disconnect"
+msgstr "Odłącz"
+
+#: admin-app
+msgid "Configuration saved"
+msgstr "Konfiguracja została zapisana"
+
+#: admin-app
+msgid "Could not load the configuration"
+msgstr "Nie można załadować konfiguracji"
+
+#: admin-app
+msgid "Banner position"
+msgstr "Pozycja bannera"
+
+#: admin-app
+msgid "Bottom"
+msgstr "Na dole"
+
+#: admin-app
+msgid "Top"
+msgstr "Na górze"
+
+#: admin-app
+msgid "Center"
+msgstr "Na środku"
+
+#: admin-app
+msgid "Layout"
+msgstr "Układ"
+
+#: admin-app
+msgid "Bar"
+msgstr "Pasek"
+
+#: admin-app
+msgid "Box"
+msgstr "Box"
+
+#: admin-app
+msgid "Modal"
+msgstr "Modal"
+
+#: admin-app
+msgid "Script autoblocking"
+msgstr "Autoblokowanie skryptów"
+
+#: admin-app
+msgid "Off: the CMP does not touch existing scripts. On: recognized trackers are paused until consent."
+msgstr "Wyłączone: CMP nie ingeruje w istniejące skrypty. Włączone: rozpoznane trackery są wstrzymane do zgody."
+
+#: admin-app
+msgid "Consent button"
+msgstr "Przycisk zgód"
+
+#: admin-app
+msgid "Show button to reopen consent settings"
+msgstr "Pokaż przycisk do ponownego otwarcia ustawień zgód"
+
+#: admin-app
+msgid "Small button in the corner allowing users to change settings"
+msgstr "Mały przycisk w rogu ekranu pozwalający użytkownikowi zmienić ustawienia"
+
+#: admin-app
+msgid "Button position"
+msgstr "Pozycja przycisku"
+
+#: admin-app
+msgid "Bottom left corner"
+msgstr "Lewy dolny róg"
+
+#: admin-app
+msgid "Bottom right corner"
+msgstr "Prawy dolny róg"
+
+#: admin-app
+msgid "Polish"
+msgstr "Polski"
+
+#: admin-app
+msgid "English"
+msgstr "English"
+
+#: admin-app
+msgid "Banner"
+msgstr "Banner"
+
+#: admin-app
+msgid "Title"
+msgstr "Tytuł"
+
+#: admin-app
+msgid "Description"
+msgstr "Opis"
+
+#: admin-app
+msgid "Buttons"
+msgstr "Przyciski"
+
+#: admin-app
+msgid "Accept All"
+msgstr "Akceptuj wszystkie"
+
+#: admin-app
+msgid "Reject All"
+msgstr "Odrzuć wszystkie"
+
+#: admin-app
+msgid "Settings"
+msgstr "Ustawienia"
+
+#: admin-app
+msgid "Save"
+msgstr "Zapisz"
+
+#: admin-app
+msgid "Categories"
+msgstr "Kategorie"
+
+#: admin-app
+msgid "Necessary"
+msgstr "Niezbędne"
+
+#: admin-app
+msgid "Analytics"
+msgstr "Analityczne"
+
+#: admin-app
+msgid "Marketing"
+msgstr "Marketingowe"
+
+#: admin-app
+msgid "Preferences"
+msgstr "Preferencje"
+
+#: admin-app
+msgid "%s - Title"
+msgstr "%s - Tytuł"
+
+#: admin-app
+msgid "%s - Description"
+msgstr "%s - Opis"
+
+#: admin-app
+msgid "Primary color"
+msgstr "Kolor główny"
+
+#: admin-app
+msgid "Button text"
+msgstr "Tekst na przycisku"
+
+#: admin-app
+msgid "Background"
+msgstr "Tło"
+
+#: admin-app
+msgid "Text"
+msgstr "Tekst"
+
+#: admin-app
+msgid "Border"
+msgstr "Obramowanie"
+
+#: admin-app
+msgid "Preview"
+msgstr "Podgląd"
+
+#: admin-app
+msgid "Google Consent Mode"
+msgstr "Google Consent Mode"
+
+#: admin-app
+msgid "Enable Google Consent Mode v2"
+msgstr "Włącz Google Consent Mode v2"
+
+#: admin-app
+msgid "Automatically communicates consent status to Google Analytics and Google Ads"
+msgstr "Automatycznie komunikuje status zgody do Google Analytics i Google Ads"
+
+#: admin-app
+msgid "Consent cookie"
+msgstr "Ciasteczko zgody"
+
+#: admin-app
+msgid "Cookie name"
+msgstr "Nazwa ciasteczka"
+
+#: admin-app
+msgid "Expiry (days)"
+msgstr "Ważność (dni)"
+
+#: admin-app
+msgid "Glassmorphism"
+msgstr "Glassmorphism"
+
+#: admin-app
+msgid "Frosted glass effect with background blur"
+msgstr "Efekt matowego szkła z rozmyciem tła"
+
+#: admin-app
+msgid "Blur:"
+msgstr "Rozmycie:"
+
+#: admin-app
+msgid "Opacity:"
+msgstr "Przezroczystość:"
+
+#: admin-app
+msgid "Floating Card 3D"
+msgstr "Floating Card 3D"
+
+#: admin-app
+msgid "Elevation effect with layered shadows"
+msgstr "Efekt uniesienia z warstwowymi cieniami"
+
+#: admin-app
+msgid "Shadow depth"
+msgstr "Głębokość cienia"
+
+#: admin-app
+msgid "Subtle"
+msgstr "Delikatny"
+
+#: admin-app
+msgid "Medium"
+msgstr "Średni"
+
+#: admin-app
+msgid "High"
+msgstr "Wysoki"
+
+#: admin-app
+msgid "Gradient Accents"
+msgstr "Gradient Accents"
+
+#: admin-app
+msgid "Gradients on buttons and borders"
+msgstr "Gradienty na przyciskach i ramkach"
+
+#: admin-app
+msgid "Apply to"
+msgstr "Zastosuj do"
+
+#: admin-app
+msgid "Both"
+msgstr "Oba"
+
+#: admin-app
+msgid "Gradient end color"
+msgstr "Kolor końcowy gradientu"
+
+#: admin-app
+msgid "Auto (lighter primary)"
+msgstr "Auto (jasniejszy primary)"
+
+#: admin-app
+msgid "Gradient angle:"
+msgstr "Kąt gradientu:"
+
+#: admin-app
+msgid "Entry animation"
+msgstr "Animacja wejścia"
+
+#: admin-app
+msgid "Animation when showing banner"
+msgstr "Animacja przy pokazywaniu bannera"
+
+#: admin-app
+msgid "Animation type"
+msgstr "Typ animacji"
+
+#: admin-app
+msgid "Slide Up"
+msgstr "Slide Up"
+
+#: admin-app
+msgid "Slide Down"
+msgstr "Slide Down"
+
+#: admin-app
+msgid "Fade"
+msgstr "Fade"
+
+#: admin-app
+msgid "Duration:"
+msgstr "Czas trwania:"
+
+#: admin-app
+msgid "Toggle animation"
+msgstr "Animacja przełączników"
+
+#: admin-app
+msgid "Effect on consent toggles"
+msgstr "Efekt na przełącznikach zgód"
+
+#: admin-app
+msgid "Spring"
+msgstr "Sprężysta"
+
+#: admin-app
+msgid "Smooth"
+msgstr "Płynna"
+
+#: admin-app
+msgid "Visual effects are optional and have graceful fallback on older browsers. Glassmorphism requires backdrop-filter support (92%+ of browsers)."
+msgstr "Efekty wizualne są opcjonalne i mają graceful fallback na starszych przeglądarkach. Glassmorphism wymaga wsparcia dla backdrop-filter (92%+ przeglądarek)."
+
+#: admin-app
+msgid "Back"
+msgstr "Wróć"
+
+#: admin-app
+msgid "General"
+msgstr "Ogólne"
+
+#: admin-app
+msgid "Texts"
+msgstr "Teksty"
+
+#: admin-app
+msgid "Colors"
+msgstr "Kolory"
+
+#: admin-app
+msgid "Effects"
+msgstr "Efekty"
+
+#: admin-app
+msgid "Advanced"
+msgstr "Zaawansowane"
+
+#: admin-app
+msgid "Saving..."
+msgstr "Zapisywanie..."
+
+#: admin-app
+msgid "Save configuration"
+msgstr "Zapisz konfigurację"
+
+#: admin-app
+msgid "Style"
+msgstr "Styl"
+
+#: admin-app
+msgid "Overlay (modal backdrop)"
+msgstr "Nakładka (tło modala)"
+
+#: admin-app
+msgid "Layout & spacing"
+msgstr "Układ i odstępy"
+
+#: admin-app
+msgid "Corner radius"
+msgstr "Zaokrąglenie rogów"
+
+#: admin-app
+msgid "Max width"
+msgstr "Maksymalna szerokość"
+
+#: admin-app
+msgid "Padding"
+msgstr "Wewnętrzny odstęp"
+
+#: admin-app
+msgid "Font family"
+msgstr "Czcionka"
+
+#: admin-app
+msgid "Default (theme)"
+msgstr "Domyślna (motyw)"
+
+#: admin-app
+msgid "Typography"
+msgstr "Typografia"
+
+#: admin-app
+msgid "Title size"
+msgstr "Rozmiar tytułu"
+
+#: admin-app
+msgid "Title weight"
+msgstr "Grubość tytułu"
+
+#: admin-app
+msgid "Description size"
+msgstr "Rozmiar opisu"
+
+#: admin-app
+msgid "Description color"
+msgstr "Kolor opisu"
+
+#: admin-app
+msgid "Button radius"
+msgstr "Zaokrąglenie przycisków"
+
+#: admin-app
+msgid "Button height"
+msgstr "Wysokość przycisku"
+
+#: admin-app
+msgid "Button text size"
+msgstr "Rozmiar tekstu przycisku"
+
+#: admin-app
+msgid "Button layout"
+msgstr "Układ przycisków"
+
+#: admin-app
+msgid "Horizontal"
+msgstr "Poziomy"
+
+#: admin-app
+msgid "Vertical"
+msgstr "Pionowy"
+
+#: admin-app
+msgid "Settings button style"
+msgstr "Styl przycisku ustawień"
+
+#: admin-app
+msgid "Reject button style"
+msgstr "Styl przycisku odrzucenia"
+
+#: admin-app
+msgid "Outlined"
+msgstr "Obrys"
+
+#: admin-app
+msgid "Ghost"
+msgstr "Przezroczysty"
+
+#: admin-app
+msgid "Link"
+msgstr "Link"
+
+#: admin-app
+msgid "Icon"
+msgstr "Ikona"
+
+#: admin-app
+msgid "Show icon"
+msgstr "Pokaż ikonę"
+
+#: admin-app
+msgid "Display a small emoji icon next to the banner title"
+msgstr "Wyświetl małą ikonę emoji obok tytułu bannera"
+
+#: admin-app
+msgid "Icon (emoji)"
+msgstr "Ikona (emoji)"
+
+#: admin-app
+msgid "Icon size"
+msgstr "Rozmiar ikony"
+
+#: admin-app
+msgid "Default consent state before the visitor chooses (GDPR requires denied):"
+msgstr "Domyślny stan zgody, zanim odwiedzający dokona wyboru (RODO wymaga odmowy):"
+
+#: admin-app
+msgid "Grant analytics_storage by default"
+msgstr "Domyślnie zezwalaj na analytics_storage"
+
+#: admin-app
+msgid "Grant ad_storage by default"
+msgstr "Domyślnie zezwalaj na ad_storage"
+
+#: admin-app
+msgid "Grant ad_user_data by default"
+msgstr "Domyślnie zezwalaj na ad_user_data"
+
+#: admin-app
+msgid "Grant ad_personalization by default"
+msgstr "Domyślnie zezwalaj na ad_personalization"
+
+#: admin-app
+msgid "Wait for update"
+msgstr "Czas oczekiwania na aktualizację"
+
+#: admin-app
+msgid "Accessibility"
+msgstr "Dostępność"
+
+#: admin-app
+msgid "WCAG 2.1 AA mode"
+msgstr "Tryb WCAG 2.1 AA"
+
+#: admin-app
+msgid "Stronger contrast, visible focus rings and ARIA labels for screen readers"
+msgstr "Mocniejszy kontrast, widoczne obramowania fokusu i etykiety ARIA dla czytników ekranu"
+
+#: admin-app
+msgid "Domains"
+msgstr "Domeny"
+
+#: admin-app
+msgid "Plans"
+msgstr "Plany"
+
+#: admin-app
+msgid "Current"
+msgstr "Aktualny"
+
+#: admin-app
+msgid "Unlimited domains"
+msgstr "Nieograniczona liczba domen"
+
+#: admin-app
+msgid "Up to %s domains"
+msgstr "Do %s domen"
+
+#: admin-app
+msgid "Your current plan"
+msgstr "Twój obecny plan"
+
+#: admin-app
+msgid "I accept the {terms} and the {privacy}"
+msgstr "Akceptuję {terms} i {privacy}"
+
+#: admin-app
+msgid "terms"
+msgstr "regulamin"
+
+#: admin-app
+msgid "privacy policy"
+msgstr "politykę prywatności"
+
+#: admin-app
+msgid "For growing businesses"
+msgstr "Dla rozwijających się firm"
+
+#: admin-app
+msgid "For larger organizations"
+msgstr "Dla większych organizacji"
+
+#: admin-app
+msgid "1 domain"
+msgstr "1 domena"
+
+#: admin-app
+msgid "Unlimited pageviews"
+msgstr "Nielimitowane odsłony"
+
+#: admin-app
+msgid "Daily auto-scan"
+msgstr "Codzienny auto-skan"
+
+#: admin-app
+msgid "Visual banner builder"
+msgstr "Wizualny kreator banera"
+
+#: admin-app
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
+
+#: admin-app
+msgid "Email & chat support"
+msgstr "Wsparcie e-mail i chat"
+
+#: admin-app
+msgid "5 domains"
+msgstr "5 domen"
+
+#: admin-app
+msgid "Everything in Pro"
+msgstr "Wszystko z planu Pro"
+
+#: admin-app
+msgid "Priority support"
+msgstr "Wsparcie priorytetowe"
+
+#: admin-app
+msgid "White-label"
+msgstr "White-label"
+
+#: admin-app
+msgid "API access"
+msgstr "Dostęp do API"
+
+#: admin-app
+msgid "Dedicated account manager"
+msgstr "Dedykowany opiekun"
+
+#: admin-app
+msgid "SLA"
+msgstr "SLA"
+
+#: admin-app
+msgid "Custom integrations"
+msgstr "Integracje na zamówienie"
+
+#: admin-app
+msgid "Bestseller"
+msgstr "Bestseller"
+
+#: admin-app
+msgid "All prices are net. Annual billing: 2 months free."
+msgstr "Wszystkie ceny netto. Przy płatności rocznej 2 miesiące gratis."
+
+#: admin-app
+msgid "Templates"
+msgstr "Szablony"
+
+#: admin-app
+msgid "Pick a ready-made banner design."
+msgstr "Wybierz gotowy projekt banera."
+
+#: admin-app
+msgid "Available on paid plans"
+msgstr "Dostępne w planach płatnych"
+
+#: admin-app
+msgid "Template applied. Review and save."
+msgstr "Zastosowano szablon. Sprawdź i zapisz."
+
+#: admin-app
+msgid "Upgrade to unlock all banner designs."
+msgstr "Przejdź na wyższy plan, aby odblokować wszystkie projekty."
+
+#: admin-app
+msgid "Free"
+msgstr "Darmowy"
+
+# WooCommerce integration (1.4.0)
+
+#: admin-app
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: admin-app
+msgid "WooCommerce-safe consent settings applied."
+msgstr "Zastosowano ustawienia zgód bezpieczne dla WooCommerce."
+
+#: admin-app
+msgid "Tracker blocking enabled."
+msgstr "Blokowanie trackerów włączone."
+
+#: admin-app
+msgid "Consent Mode defaults set to denied."
+msgstr "Domyślne Consent Mode ustawione na „odmowa”."
+
+#: admin-app
+msgid "Loading WooCommerce status..."
+msgstr "Wczytywanie statusu WooCommerce..."
+
+#: admin-app
+msgid "WooCommerce store"
+msgstr "Sklep WooCommerce"
+
+#: admin-app
+msgid "WooCommerce detected. The consent banner and Google Consent Mode defaults load on every page — including cart and checkout — without blocking WooCommerce or payment scripts."
+msgstr "Wykryto WooCommerce. Banner zgód i domyślne Google Consent Mode ładują się na każdej stronie — w tym w koszyku i przy kasie — bez blokowania skryptów WooCommerce ani płatności."
+
+#: admin-app
+msgid "WooCommerce is not active on this site."
+msgstr "WooCommerce nie jest aktywne na tej stronie."
+
+#: admin-app
+msgid "Not found"
+msgstr "Nie znaleziono"
+
+#: admin-app
+msgid "No trackers before consent"
+msgstr "Brak trackerów przed zgodą"
+
+#: admin-app
+msgid "These checks confirm your store sets analytics and advertising tags to denied until a visitor consents."
+msgstr "Te punkty potwierdzają, że sklep ustawia tagi analityczne i reklamowe na „odmowa” do czasu wyrażenia zgody przez odwiedzającego."
+
+#: admin-app
+msgid "Consent defaults set to denied (Google Consent Mode v2)"
+msgstr "Domyślne zgody ustawione na „odmowa” (Google Consent Mode v2)"
+
+#: admin-app
+msgid "The inline stub denies analytics_storage, ad_storage, ad_user_data and ad_personalization before any Google tag runs."
+msgstr "Wbudowany skrypt odmawia analytics_storage, ad_storage, ad_user_data i ad_personalization, zanim uruchomi się jakikolwiek tag Google."
+
+#: admin-app
+msgid "Consent Mode is not denying every storage type by default. Required for GDPR before consent."
+msgstr "Consent Mode nie odmawia domyślnie wszystkich typów pamięci. Wymagane przez RODO przed zgodą."
+
+#: admin-app
+msgid "Set to denied"
+msgstr "Ustaw na „odmowa”"
+
+#: admin-app
+msgid "Analytics & advertising trackers blocked until consent"
+msgstr "Trackery analityczne i reklamowe zablokowane do czasu zgody"
+
+#: admin-app
+msgid "Recognised GA4, Google Ads and Meta Pixel requests are paused until the visitor accepts."
+msgstr "Rozpoznane żądania GA4, Google Ads i Meta Pixel są wstrzymane do czasu akceptacji przez odwiedzającego."
+
+#: admin-app
+msgid "Script autoblocking is off, so trackers can fire before consent. Turn it on for a compliant store."
+msgstr "Automatyczne blokowanie skryptów jest wyłączone, więc trackery mogą uruchomić się przed zgodą. Włącz je, aby sklep był zgodny z przepisami."
+
+#: admin-app
+msgid "Enable blocking"
+msgstr "Włącz blokowanie"
+
+#: admin-app
+msgid "WooCommerce cart & checkout stay functional"
+msgstr "Koszyk i kasa WooCommerce działają poprawnie"
+
+#: admin-app
+msgid "Cart and session cookies are treated as strictly necessary, so they are never blocked — checkout is not broken."
+msgstr "Pliki cookie koszyka i sesji są traktowane jako niezbędne, więc nigdy nie są blokowane — kasa nie zostaje zepsuta."
+
+#: admin-app
+msgid "Paused before consent"
+msgstr "Wstrzymane przed zgodą"
+
+#: admin-app
+msgid "Always allowed (necessary)"
+msgstr "Zawsze dozwolone (niezbędne)"
+
+#: admin-app
+msgid "Store is consent-ready"
+msgstr "Sklep gotowy pod zgody"
+
+#: admin-app
+msgid "Applying..."
+msgstr "Stosowanie..."
+
+#: admin-app
+msgid "Apply WooCommerce-safe settings"
+msgstr "Zastosuj ustawienia bezpieczne dla WooCommerce"
+
+#: admin-app
+msgid "Open banner editor"
+msgstr "Otwórz edytor bannera"
+
+#: admin-app
+msgid "\"Apply WooCommerce-safe settings\" turns on autoblocking and denies all Consent Mode defaults. Pick the \"WooCommerce Shop\" template in the banner editor for a matching design."
+msgstr "„Zastosuj ustawienia bezpieczne dla WooCommerce” włącza automatyczne blokowanie i odmawia wszystkich domyślnych Consent Mode. Wybierz szablon „WooCommerce Shop” w edytorze bannera, aby dopasować wygląd."
+
+#: admin-app
+msgid "Detected tracking plugins"
+msgstr "Wykryte wtyczki śledzące"
+
+#: admin-app
+msgid "Tags from these plugins should fire only after consent. CookiePilot's Consent Mode signal and autoblocking gate them automatically."
+msgstr "Tagi z tych wtyczek powinny uruchamiać się dopiero po zgodzie. Sygnał Consent Mode i automatyczne blokowanie CookiePilot kontrolują je automatycznie."
+
+#: admin-app
+msgid "Consent Mode aware"
+msgstr "Obsługuje Consent Mode"
+
+#: admin-app
+msgid "Gated by autoblocking"
+msgstr "Kontrolowane przez autoblokowanie"
+
+#: admin-app
+msgid "Integrated with CookiePilot"
+msgstr "Zintegrowane z CookiePilot"
+
+#: admin-app
+msgid "Cookie declaration, audit & DSAR"
+msgstr "Deklaracja cookies, audyt i DSAR"
+
+#: admin-app
+msgid "The daily cookie scan, the public cookie declaration, the consent audit log and data-subject (DSAR) exports run server-side and are managed from your CookiePilot dashboard."
+msgstr "Codzienne skanowanie cookies, publiczna deklaracja cookies, dziennik audytu zgód oraz eksporty DSAR działają po stronie serwera i są zarządzane z panelu CookiePilot."
